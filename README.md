@@ -1,3 +1,35 @@
+
+<div align="right">
+  <details>
+    <summary >🌐 Language</summary>
+    <div>
+      <div align="center">
+        <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=en">English</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=zh-CN">简体中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=zh-TW">繁體中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=ja">日本語</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=ko">한국어</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=hi">हिन्दी</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=th">ไทย</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=fr">Français</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=de">Deutsch</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=es">Español</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=it">Italiano</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=ru">Русский</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=pt">Português</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=nl">Nederlands</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=pl">Polski</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=ar">العربية</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=fa">فارسی</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=tr">Türkçe</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=vi">Tiếng Việt</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=id">Bahasa Indonesia</a>
+        | <a href="https://openaitx.github.io/view.html?user=oopslink&project=trading-skills&lang=as">অসমীয়া</
+      </div>
+    </div>
+  </details>
+</div>
+
 # trading-skills
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
